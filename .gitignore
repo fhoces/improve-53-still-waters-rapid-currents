@@ -1,0 +1,16 @@
+# No data in this repository, real or made up.
+improved/test/output/
+input/
+output/
+*.csv
+*.tsv
+*.dta
+*.parquet
+*.rds
+*.RData
+*.sas7bdat
+*.zip
+*.pdf
+*.png
+.DS_Store
+.Rhistory
