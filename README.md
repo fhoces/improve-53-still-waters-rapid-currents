@@ -4,6 +4,8 @@ Anders Humlum and Emilie Vestergaard, "Still Waters, Rapid Currents: Early Labor
 Generative AI", NBER Working Paper 33777, May 2025, revised March 2026 (earlier title "Large Language Models, Small
 Labor Market Effects"). Paper: https://www.nber.org/papers/w33777
 
+**What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
+
 This repository holds the code of one improvement made by the census of quantitative analyses of AI and the US
 economy (row 53 of that census). The improvement was carried out on 9 December 2026. The repository holds code and
 notes only. It holds no data, real or made up.
@@ -13,7 +15,7 @@ notes only. It holds no data, real or made up.
 | Folder | Who wrote it | What it holds |
 |---|---|---|
 | `original/` | The authors | Nothing. The authors published no code and no data for this paper. `original/README.md` lists every place that was searched, and when. |
-| `improved/` | The census project (an AI agent, Claude Opus, checked by a second one) | R code written from the paper: it builds the monthly worker and workplace panels and estimates the paper's equations 2 and 3. A test on a made-up panel. Notes on how the paper was read. |
+| `improved/` | The census project (Claude Opus, as the agent that wrote the code and as a second agent that checked it) | R code written from the paper: it builds the monthly worker and workplace panels and estimates the paper's equations 2 and 3. A test on a made-up panel. Notes on how the paper was read. |
 
 The improved code has never run on the authors' data. It was tested only on a made-up panel, to show that it runs
 from start to end and returns effects planted by hand. The paper does not state every choice. Each unstated choice
