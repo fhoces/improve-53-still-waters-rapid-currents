@@ -5,8 +5,8 @@
 | Study | Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI (earlier title: Large Language Models, Small Labor Market Effects) |
 | Authors | Anders Humlum and Emilie Vestergaard, 2025 |
 | Version used | NBER Working Paper 33777, revision of March 2026, https://www.nber.org/papers/w33777 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists, the data are private, so it cannot be run to the paper's result; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists, the data are private, so it cannot be run to the paper's result; mark "our code" |
 | Date | 9 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 14.51 dollars at list prices (search for materials and checks 7.11, writing the code and its test 7.40) |
@@ -15,7 +15,7 @@
 The paper describes its method with equations, but the authors published no code and no data. This repository adds R
 code, written from the paper, that builds the monthly worker and workplace panels and estimates the paper's two
 difference-in-differences equations. The data are held by Statistics Denmark and are private. So the code has run
-only on a made-up panel, and the score rises from 3 to 4 of 7, not higher.
+only on a made-up panel, and the score rises from 2 to 3 of 6, not higher.
 
 ## 2. What the authors published
 The paper and its earlier versions. No code and no data. Searched on 9 December 2026, before any code was written:

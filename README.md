@@ -22,7 +22,7 @@ from start to end and returns effects planted by hand. The paper does not state 
 is a named switch in `improved/code/settings.R`, with a default and the line of the paper it rests on. Nothing here
 can show that a default matches what the authors did. `improved/README.md` lists the switches.
 
-Level in the census: 3 of 7 as published (method described in detail, no code or data). Level 4 of 7 with this
+Level in the census: 2 of 6 as published (method described in detail, no code or data). Level 3 of 6 with this
 code (code exists, the data are private, so the chain does not run to the paper's result).
 
 ## How to get the data
